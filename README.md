@@ -8,6 +8,7 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 | Week 3, Day 4 | [`notebooks/week-3/day-4-umap.ipynb`](notebooks/week-3/day-4-umap.ipynb) | Draws the digits and the client's accounts in two dimensions with UMAP, beside t-SNE and PCA, and places new rows on a picture already drawn. About 15 minutes. |
 | Week 3, Day 5 | [`notebooks/week-3/day-5-prophet.ipynb`](notebooks/week-3/day-5-prophet.ipynb) | Forecasts the client's weekly parcels with Prophet and with a seasonal ARIMA that is too slow for the browser, scores both on last year's peak beside the lesson's method, and shows how far reasonable methods disagree about November and December 2026. About 20 minutes. |
 | Week 3 | [`notebooks/week-3/model-card-template.ipynb`](notebooks/week-3/model-card-template.ipynb) | An empty frame for the week's deliverable: five headings and the cells that load the client's files. |
+| Week 4, Day 2 | [`notebooks/week-4/day-2-pytorch.ipynb`](notebooks/week-4/day-2-pytorch.ipynb) | PyTorch: tensors, autograd, the training loop, Monday's network rebuilt with its bill, dropout and batch normalisation; then a filter and a small CNN on photos of box blanks, and transfer learning with ResNet-18, frozen and fine-tuned. Needs the T4 GPU for Parts 4 to 6. About 50 minutes inside the lesson. |
 
 ## Open it in Colab
 
@@ -16,6 +17,8 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 [Open Week 3 Day 4 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-3/day-4-umap.ipynb)
 
 [Open Week 3 Day 5 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-3/day-5-prophet.ipynb)
+
+[Open Week 4 Day 2 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-2-pytorch.ipynb)
 
 Colab needs a Google account. Once it opens, press **Runtime → Run all**. The first cell installs the library the notebook needs, and the notebook reads its data from this repository, so there is nothing to upload.
 
@@ -49,3 +52,5 @@ The path is relative to the notebook's own folder.
 ## The data
 
 `data/shipments_history.csv` (21,511 delivered shipments, January 2024 to September 2026), `data/shipments_history_october.csv` (994 parcels dispatched in October 2026, with no delivery times) and `data/customers_history.csv` (240 accounts) belong to the course's fictional logistics client. The client, its accounts, names and shipments are all made up for the course. No real company, person or shipment is described.
+
+`data/box-photos/` holds 384 real photos of cardboard box blanks, used in Week 4 Day 2. They are changed copies from a public set and are shared under CC BY-NC-SA 4.0 (non-commercial, credit, share-alike). That licence covers that folder only; its own `README.md` has the credit and what was changed.

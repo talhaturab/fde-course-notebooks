@@ -9,6 +9,7 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 | Week 3, Day 5 | [`notebooks/week-3/day-5-prophet.ipynb`](notebooks/week-3/day-5-prophet.ipynb) | Forecasts the client's weekly parcels with Prophet and with a seasonal ARIMA that is too slow for the browser, scores both on last year's peak beside the lesson's method, and shows how far reasonable methods disagree about November and December 2026. About 20 minutes. |
 | Week 3 | [`notebooks/week-3/model-card-template.ipynb`](notebooks/week-3/model-card-template.ipynb) | An empty frame for the week's deliverable: five headings and the cells that load the client's files. |
 | Week 4, Day 2 | [`notebooks/week-4/day-2-pytorch.ipynb`](notebooks/week-4/day-2-pytorch.ipynb) | PyTorch: tensors, autograd, the training loop, Monday's network rebuilt with its bill, dropout and batch normalisation; then a filter and a small CNN on photos of box blanks, and transfer learning with ResNet-18, frozen and fine-tuned. Needs the T4 GPU for Parts 4 to 6. About 50 minutes inside the lesson. |
+| Week 4, Day 2 lab | [`notebooks/week-4/day-2-lab.ipynb`](notebooks/week-4/day-2-lab.ipynb) | The day's lab: build the tensors, a split by box, a small CNN, the training loop and a frozen ResNet-18 for the box photos, then a CNN of your own for handwritten digits. Every step checks itself. Needs the T4 GPU. About 50 minutes. |
 
 ## Open it in Colab
 
@@ -19,6 +20,8 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 [Open Week 3 Day 5 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-3/day-5-prophet.ipynb)
 
 [Open Week 4 Day 2 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-2-pytorch.ipynb)
+
+[Open the Week 4 Day 2 lab in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-2-lab.ipynb)
 
 Colab needs a Google account. Once it opens, press **Runtime → Run all**. The first cell installs the library the notebook needs, and the notebook reads its data from this repository, so there is nothing to upload.
 

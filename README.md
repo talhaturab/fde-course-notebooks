@@ -12,6 +12,8 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 | Week 4, Day 2 lab | [`notebooks/week-4/day-2-lab.ipynb`](notebooks/week-4/day-2-lab.ipynb) | The day's lab: build the tensors, a split by box, a small CNN, the training loop and a frozen ResNet-18 for the box photos, then a CNN of your own for handwritten digits. Every step checks itself. Needs the T4 GPU. About 50 minutes. |
 | Week 4, Day 3 | [`notebooks/week-4/day-3-text.ipynb`](notebooks/week-4/day-3-text.ipynb) | An LSTM that reads the client's support tickets and answers "is it urgent?", built from an embedding layer, an LSTM layer and one neuron, with four gaps to fill; then spaCy: tokens, lemmas, named entities and the Matcher; GloVe as a starting point; ten starts against a tuned baseline; extraction scored with precision and recall; and November's predictions saved for Friday. No GPU needed. Part 1 in class, Parts 2 to 5 at home. |
 | Week 4, Day 3 lab | [`notebooks/week-4/day-3-lab.ipynb`](notebooks/week-4/day-3-lab.ipynb) | The day's Colab lab: a vocabulary, padded rows, an LSTM for the five ticket categories with CrossEntropyLoss, the training loop, a score beside TF-IDF, and patterns for order numbers and postcodes scored against true values. Seven steps, each with a check; ends in a receipt for the lab page. No GPU needed. About 35 minutes. |
+| Week 4, Day 4 | [`notebooks/week-4/day-4-bert.ipynb`](notebooks/week-4/day-4-bert.ipynb) | Fine-tune DistilBERT on the client's support tickets to answer "is it urgent?": the tokenizer and its word pieces, a batch, a new last layer, the training loop with a very small learning rate and a rule for which epoch to keep, with five gaps to fill; then three seeds, the misses beside counted words, speed, and November's predictions saved for Friday. Needs the T4 GPU. Parts 1 and 2 in class, Parts 3 to 5 at home. |
+| Week 4, Day 4 lab | [`notebooks/week-4/day-4-lab.ipynb`](notebooks/week-4/day-4-lab.ipynb) | The day's Colab lab: fine-tune DistilBERT on the five ticket categories, score it beside TF-IDF and time it. Six steps, each with a check; ends in a receipt for the lab page. Needs the T4 GPU. |
 
 ## Open it in Colab
 
@@ -28,6 +30,10 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 [Open Week 4 Day 3 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-3-text.ipynb)
 
 [Open the Week 4 Day 3 lab in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-3-lab.ipynb)
+
+[Open Week 4 Day 4 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-4-bert.ipynb)
+
+[Open the Week 4 Day 4 lab in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-4-lab.ipynb)
 
 Colab needs a Google account. Once it opens, press **Runtime → Run all**. The first cell installs the library the notebook needs, and the notebook reads its data from this repository, so there is nothing to upload.
 

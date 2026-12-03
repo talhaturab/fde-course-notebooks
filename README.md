@@ -14,6 +14,7 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 | Week 4, Day 3 lab | [`notebooks/week-4/day-3-lab.ipynb`](notebooks/week-4/day-3-lab.ipynb) | The day's Colab lab: a vocabulary, padded rows, an LSTM for the five ticket categories with CrossEntropyLoss, the training loop, a score beside TF-IDF, and patterns for order numbers and postcodes scored against true values. Seven steps, each with a check; ends in a receipt for the lab page. No GPU needed. About 35 minutes. |
 | Week 4, Day 4 | [`notebooks/week-4/day-4-bert.ipynb`](notebooks/week-4/day-4-bert.ipynb) | Fine-tune DistilBERT on the client's support tickets to answer "is it urgent?": the tokenizer and its word pieces, a batch, a new last layer, the training loop with a very small learning rate and a rule for which epoch to keep, with five gaps to fill; then three seeds, the misses beside counted words, speed, and November's predictions saved for Friday. Needs the T4 GPU. Parts 1 and 2 in class, Parts 3 to 5 at home. |
 | Week 4, Day 4 lab | [`notebooks/week-4/day-4-lab.ipynb`](notebooks/week-4/day-4-lab.ipynb) | The day's Colab lab (problem 3 on the lab page): fine-tune DistilBERT on the five ticket categories, score it beside TF-IDF and time it. Six steps, each with a check; ends in a receipt for the lab page. Needs the T4 GPU. |
+| Week 4, Day 5 | [`notebooks/week-4/day-5-report.ipynb`](notebooks/week-4/day-5-report.ipynb) | Score your models on the client's November tickets once, by rules fixed beforehand, compare them on the same tickets, and build the table for your comparison report. Three gaps to fill. No GPU needed. |
 
 ## Open it in Colab
 
@@ -34,6 +35,8 @@ The Google Colab notebooks for the free course *Forward Deployed AI/ML Engineer*
 [Open Week 4 Day 4 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-4-bert.ipynb)
 
 [Open the Week 4 Day 4 lab in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-4-lab.ipynb)
+
+[Open Week 4 Day 5 in Colab](https://colab.research.google.com/github/talhaturab/fde-course-notebooks/blob/main/notebooks/week-4/day-5-report.ipynb)
 
 Colab needs a Google account. Once it opens, press **Runtime → Run all**. The first cell installs the library the notebook needs, and the notebook reads its data from this repository, so there is nothing to upload.
 
